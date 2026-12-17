@@ -16,26 +16,29 @@
 
 <h2 align="center">Projects</h2>
 
-<p align="center">
-  <strong><a href="https://codingtutor.acris.dev">Coding Tutor ↗</a></strong><br>
-  기초 프로그래밍 학습 사이트
-</p>
-
-<p align="center">
-  <strong><a href="https://github.com/acris-amg126/online-survey-tool-management-system">온라인 설문도구 관리체계 ↗</a></strong><br>
-  KSJ 17기 팀 프로젝트 리뉴얼
-</p>
-
-<p align="center">
-  <strong><a href="https://www.google.com/">외뚜기 ↗</a></strong><br>
-  외톨이 청년을 위한 웹 서비스<br>
-  <sub>부산시 아이디어 경진대회 BSORI 우수상</sub>
-</p>
-
-<p align="center">
-  <strong><a href="https://github.com/acris-amg126/web-security-lab">Web Security Lab ↗</a></strong><br>
-  웹 보안 연구 및 취약점 분석 기록
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="450">
+      <strong><a href="https://codingtutor.acris.dev">Coding Tutor ↗</a></strong><br>
+      기초 프로그래밍 학습 사이트
+    </td>
+    <td align="center" valign="middle" width="450">
+      <strong><a href="https://github.com/acris-amg126/web-security-lab">Web Security Lab ↗</a></strong><br>
+      웹 보안 연구 및 취약점 분석 기록
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="450">
+      <strong><a href="https://www.google.com/">외뚜기 ↗</a></strong><br>
+      외톨이 청년을 위한 웹 서비스<br>
+      <sub>부산시 아이디어 경진대회 BSORI 우수상</sub>
+    </td>
+    <td align="center" valign="middle" width="450">
+      <strong><a href="https://github.com/acris-amg126/online-survey-tool-management-system">온라인 설문도구 관리체계 ↗</a></strong><br>
+      KSJ 17기 팀 프로젝트 리뉴얼
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Certifications</h2>
 
