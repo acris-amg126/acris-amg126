@@ -24,9 +24,9 @@
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-  <kbd>정보처리기사</kbd>
-  <kbd>네트워크관리사 2급</kbd>
-  <kbd>SQLD</kbd>
+  <strong>정보처리기사</strong><br>
+  <strong>네트워크관리사 2급</strong><br>
+  <strong>SQLD</strong>
 </p>
 
 ---
