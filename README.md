@@ -17,6 +17,12 @@
 <h2 align="center">Projects</h2>
 
 <table align="center">
+  <thead>
+    <tr>
+      <th align="center">Software</th>
+      <th align="center">Security</th>
+    </tr>
+  </thead>
   <tr>
     <td align="center" valign="middle" width="450">
       <strong><a href="https://codingtutor.acris.dev">Coding Tutor ↗</a></strong><br>
