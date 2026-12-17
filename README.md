@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.google.com/">
-    <img src="https://img.shields.io/badge/Blog-Coming%20Soon-fabd2f?style=for-the-badge&amp;logo=rss&amp;logoColor=fabd2f&amp;labelColor=282828" alt="Blog · Coming Soon">
+    <img src="https://img.shields.io/badge/Blog-282828?style=for-the-badge&amp;logo=rss&amp;logoColor=fabd2f&amp;labelColor=282828" alt="Blog">
   </a>
 </p>
 
