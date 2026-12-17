@@ -18,7 +18,7 @@
 
 <p align="center">
   <strong><a href="https://coding-tutor.acris.dev/#/home">Coding Tutor ↗</a></strong><br>
-  <sub>프로그래밍 학습 사이트</sub>
+  <sub>기초 프로그래밍 학습 사이트</sub>
 </p>
 
 ---
