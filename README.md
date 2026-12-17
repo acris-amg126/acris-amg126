@@ -21,30 +21,26 @@
   기초 프로그래밍 학습 사이트
 </p>
 
-<h2 align="center">Awards</h2>
+<p align="center">
+  <strong><a href="https://github.com/acris-amg126/online-survey-tool-management-system">온라인 설문도구 관리체계 ↗</a></strong><br>
+  KSJ 17기 팀 프로젝트 리뉴얼
+</p>
 
 <p align="center">
-  <strong>부산시 아이디어 경진대회 BSORI 우수상</strong><br>
-  MZ 외톨이 청년을 위한 웹 서비스 개발<br>
-  <sub>2025.12.05</sub>
+  <strong><a href="https://www.google.com/">외뚜기 ↗</a></strong><br>
+  외톨이 청년을 위한 웹 서비스<br>
+  <sub>부산시 아이디어 경진대회 BSORI 우수상</sub>
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/acris-amg126/web-security-lab">Web Security Lab ↗</a></strong><br>
+  웹 보안 연구 및 취약점 분석 기록
 </p>
 
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-  <strong>정보처리기사</strong> &ensp;·&ensp; <strong>네트워크관리사&nbsp;2급</strong> &ensp;·&ensp; <strong>SQLD</strong>
-</p>
-
-<h2 align="center">Education &amp; Activities</h2>
-
-<p align="center">
-  <strong>K-Shield Jr 정보보호관리진단 과정 이수</strong><br>
-  <sub>2026.07.20 ~ 2026.09.10 &ensp;·&ensp; 300시간</sub>
-</p>
-
-<p align="center">
-  <strong>동의대학교 교내 취업 동아리 BOB (Best of Best)</strong><br>
-  <sub>2025.03 ~ 2026.12</sub>
+  <strong>정보보안기사</strong> &ensp;·&ensp; <strong>정보처리기사</strong> &ensp;·&ensp; <strong>네트워크관리사&nbsp;2급</strong> &ensp;·&ensp; <strong>SQLD</strong>
 </p>
 
 ---
