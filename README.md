@@ -36,7 +36,7 @@
   <tr>
     <td align="center" valign="middle" width="450">
       <strong><a href="https://www.google.com/">외뚜기 ↗</a></strong><br>
-      외톨이 청년을 위한 웹 서비스<br>
+      외톨이 청년을 위한 웹 서비스 리뉴얼<br>
       <sub>부산시 아이디어 경진대회 BSORI 우수상</sub>
     </td>
     <td align="center" valign="middle" width="450">
