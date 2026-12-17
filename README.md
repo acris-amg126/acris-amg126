@@ -21,6 +21,14 @@
   <sub>기초 프로그래밍 학습 사이트</sub>
 </p>
 
+<h2 align="center">Certifications</h2>
+
+<p align="center">
+  <kbd>정보처리기사</kbd>
+  <kbd>네트워크관리사 2급</kbd>
+  <kbd>SQLD</kbd>
+</p>
+
 ---
 
 <div align="center">
