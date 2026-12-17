@@ -1,7 +1,7 @@
 <h1 align="center">ACRIS</h1>
 
 <p align="center">
-  <samp>Security Research · Offensive Security</samp>
+  <samp>Software & Security</samp>
 </p>
 
 <p align="center">
