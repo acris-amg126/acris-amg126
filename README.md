@@ -16,7 +16,7 @@
 
 | Project | Description |
 | :--- | :--- |
-| **[Coding Tutor ↗](https://coding-tutor.acris.dev/#/home)** | 강의, 연습 문제, 실전 프로젝트로 C와 Python을 배우는 사이트 |
+| **[Coding Tutor ↗](https://coding-tutor.acris.dev/#/home)** | 프로그래밍 학습 사이트 |
 
 ---
 
