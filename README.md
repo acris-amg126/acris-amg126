@@ -17,7 +17,7 @@
 <h2 align="center">Projects</h2>
 
 <p align="center">
-  <strong><a href="https://coding-tutor.acris.dev/#/home">Coding Tutor ↗</a></strong><br>
+  <strong><a href="https://codingtutor.acris.dev">Coding Tutor ↗</a></strong><br>
   기초 프로그래밍 학습 사이트
 </p>
 
