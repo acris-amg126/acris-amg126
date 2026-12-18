@@ -49,7 +49,7 @@
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-  <strong>정보처리기사</strong> &ensp;·&ensp; <strong>네트워크관리사&nbsp;2급</strong> &ensp;·&ensp; <strong>SQLD</strong>
+  <strong>정보보안기사(필합)</strong> &ensp;·&ensp; <strong>정보처리기사</strong> &ensp;·&ensp; <strong>네트워크관리사&nbsp;2급</strong> &ensp;·&ensp; <strong>SQLD</strong> <strong>리눅스마스터 2급(필합)</strong> &ensp;·&ensp; 
 </p>
 
 ---
